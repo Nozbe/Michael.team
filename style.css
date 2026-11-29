@@ -1159,8 +1159,7 @@ nav.tags a:hover {
   height: 0;
   overflow: hidden;
   border-radius: var(--radius-sm);
-  /* margin: var(--s3) 0; FIX for YTWATCHER */
-  margin: 0;
+  margin: var(--s3) 0;
   /* a ground for the moment before the player paints */
   background: var(--surface);
 }
