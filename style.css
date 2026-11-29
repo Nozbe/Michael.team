@@ -664,7 +664,8 @@ header > div:not(.header):not(.headerblack) {
   color: var(--fg);
   background: var(--surface);
   border-bottom: 1px solid var(--line);
-  padding: var(--s5) var(--s3) var(--s4);
+  /* padding: var(--s5) var(--s3) var(--s4); FIX YTWATCHER */
+  padding: var(--s3);
 }
 
 .headerblack h1, .headerblack h2, .headerblack h3 {
@@ -692,7 +693,7 @@ header > div:not(.header):not(.headerblack) {
    9. ARTICLE BODY
    -------------------------------------------------------------------------- */
 
-.entry { padding: var(--s4) var(--s3) var(--s5); }
+.entry { padding: var(--s3) var(--s3) var(--s5); }
 
 /* CHANGED: one flow rule replaces per-element padding, so spacing cannot drift
    or collapse unpredictably between different kinds of block. */
@@ -1158,7 +1159,8 @@ nav.tags a:hover {
   height: 0;
   overflow: hidden;
   border-radius: var(--radius-sm);
-  margin: var(--s3) 0;
+  /* margin: var(--s3) 0; FIX for YTWATCHER */
+  margin: 0;
   /* a ground for the moment before the player paints */
   background: var(--surface);
 }

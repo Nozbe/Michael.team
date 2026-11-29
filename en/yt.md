@@ -3,7 +3,6 @@ permalink: /yt/
 title: "Cookie-free YouTube watcher"
 js: getYouTube
 img: yt.jpg
-domain: Xoutu.be
 ---
 
 <div id="yt"></div>
