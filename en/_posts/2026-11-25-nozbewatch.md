@@ -73,6 +73,8 @@ I've also created a new simple Shortcut that lets you add a task to Nozbe quicke
 
 ### [Nozbe Task Shortcut][s]
 
+{% include podcast-one.html id="noofficefm" episode="1000805668073" url="noofficefm-99" %}
+
 [s]: https://www.icloud.com/shortcuts/e6a92dd36cd04048b0fdc311175330ae
 
 [n]: https://michael.gratis/nozbe
