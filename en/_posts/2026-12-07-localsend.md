@@ -13,7 +13,7 @@ Recently because of [vibe coding](/vibe) and [AI agents](/agent) I've been worki
 
 ## Get [LocalSend][l] - it's free and open source!
 
-You can get it for all your devices, change their names and you'll see each one. You can send files between them, send clipboard contents as well… it's glorious.
+[You can get it for all your devices][l], change their names and you'll see each one. You can send files between them, send clipboard contents as well… it's glorious.
 
 Anyway, just felt like recommending it…
 
