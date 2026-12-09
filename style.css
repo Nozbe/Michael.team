@@ -688,6 +688,42 @@ header > div:not(.header):not(.headerblack) {
   opacity: .92;
 }
 
+/* Post tags in the hero: chips like the tag cloud on /archive/ (nav.tags).
+   On a photo (.header) the chip is a translucent white outline so it reads on
+   the dark scrim; on a plain title block (.headerblack) it uses the hairline. */
+h3.posttags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  opacity: 1;
+}
+h3.posttags a {
+  font-size: .85rem;
+  font-weight: 500;
+  line-height: 1.1;
+  padding: .42rem .7rem;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: border-color .15s ease, background .15s ease;
+}
+.header h3.posttags a {
+  border: 1px solid rgba(255, 255, 255, .45);
+  background: rgba(0, 0, 0, .2);
+}
+.header h3.posttags a:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, .15);
+}
+.headerblack h3.posttags a {
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+.headerblack h3.posttags a:hover {
+  text-decoration: none;
+  border-color: color-mix(in oklab, var(--accent) 45%, var(--line));
+  background: var(--accent-soft);
+}
+
 
 /* ----------------------------------------------------------------------------
    9. ARTICLE BODY
@@ -1129,9 +1165,14 @@ nav.tags a:hover {
   background: var(--surface);
 }
 #prevnext a:hover { border-color: var(--accent); }
+/* No newer post (this is the latest): post.js still adds an empty <a class="next">
+   with no href. Keep its half of the row so "previous" stays on the left, but
+   draw nothing there. */
+#prevnext a:not([href]) { border-color: transparent; background: none; }
 #prevnext .next { text-align: right; }
 @media (max-width: 640px) {
   #prevnext a, #prevnext .next { flex: 1 1 100%; text-align: center; }
+  #prevnext a:not([href]) { display: none; }
 }
 
 #related { margin: 0 0 var(--s4) 0; display: flex; flex-direction: column; gap: .15rem; }

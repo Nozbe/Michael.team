@@ -1,18 +1,12 @@
 {% if include.tags.size>0 -%}
 {% if langvar==nil %}{% include lang.html %}{% endif -%}
-{% assign comma = "" -%}
-{% assign comma2 = "" -%}
 {% capture taglist %}tags{{ langvar }}{% endcapture -%}
+{% capture tagsout -%}
 {% for tag in include.tags -%}
-{% for item in site.data.main.[taglist] -%}
-{% if tag==item.name -%}
-{% if include.short!=nil -%}
-{{ comma }}{{ item.emoj }}{% assign comma = " " -%}
-{% else -%}
-{{ comma }}<a href="{{ langpath }}/{{ item.name }}/">{{ item.emoj }}{{ item.titl }}</a>{% assign comma = "," -%}
-{% capture tagcommas %}{{ tagcommas }}{{ comma2 }}{{ item.name }}{% endcapture %}{% assign comma2 = "," -%}
-{% endif -%}
-{% endif -%}
+{% assign item = site.data.main.[taglist] | where: "name", tag | first -%}
+{% if item -%}
+{% if include.short %}{{ item.emoj }}{% else %}<a href="{{ langpath }}/{{ item.name }}/">{{ item.emoj }}{{ item.titl }}</a>{% endif %} {% endif -%}
 {% endfor -%}
-{% endfor -%}
+{% endcapture -%}
+{{ tagsout | strip -}}
 {% endif -%}
