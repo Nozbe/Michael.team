@@ -160,8 +160,14 @@ body, h1, h2, h3, h4, h5, h6, p, blockquote, figure, pre, dl, dd, ul, ol {
 img, video, iframe, svg {
   display: block;
   max-width: 100%;
-  height: auto;
 }
+/* Not iframes: unlike images they have no intrinsic ratio, so height:auto
+   dropped YouTube Shorts (videos.html, a bare 270×480 iframe) to the 150px
+   default. Wide embeds sit in .embed-container, which sizes them itself. */
+img, video, svg { height: auto; }
+
+/* YouTube Shorts: a narrow 270px portrait player, centred in the column. */
+iframe.short { margin-inline: auto; }
 
 input, button, textarea, select { font: inherit; color: inherit; }
 
