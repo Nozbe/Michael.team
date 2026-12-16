@@ -1,6 +1,7 @@
 ---
 tags: [ai,nozbe]
 cover: "agentrules.jpg"
+c: 1
 ---
 
 # Rules of working with agents in Nozbe are just getting better!
