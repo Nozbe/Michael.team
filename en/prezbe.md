@@ -21,14 +21,14 @@ December 17, 2026 Prezbe is a public beta — [TestFlight][t]:
 
 Start with "Try the Sample" — it shows every slide type and explains how it's written. I'd love your feedback: take a screenshot in the app and tap Share Beta Feedback.
 
-To understand the magic of Prezbe, it converts [this article](/prezbe-sample) ([source in Markdown](https://github.com/Nozbe/Michael.team/blob/master/en/prezbe-sample.md?plain=1)) into [this presentation](/pdf/prezbe.pdf).
+To understand the magic of Prezbe, it converts [this article](/prezbe-sample) ([source in Markdown](https://github.com/Nozbe/Michael.team/blob/master/en/prezbe-sample.md?plain=1)) into [this presentation](/pdf/prezbe.pdf) (and a [PDF handout with speaker notes](/pdf/prezbe-notes.pdf)).
 
 ## Testing
 
 To test Prezbe, open the app:
 
-1. Start with the sample: tap "Try the Sample", open it and swipe through. Show the notes (Show Notes in the top bar) to see how each slide is written.
-2. Make your own: write a short Markdown file (# or ## for each slide's header, #### for a paragraph, ##### for bullets, `![Photo](picture.jpg)` for a picture) and add it with +, or copy the text and long-press + › Paste from Clipboard.
+1. Start with the sample: tap **"Try the Sample"**, open it and swipe through. Show the notes (Show Notes in the top bar) to see how each slide is written.
+2. Make your own: write a short Markdown file (`#` or `##` for each slide's header, `###` for sub-header, `####` for a paragraph, `#####` for bullets, `![Photo](picture.jpg)` for a picture) and add it with `+`, or copy the text and  "Paste from Clipboard".
 3. Edit the source in the Files app or on your Mac and watch the slides rebuild by themselves.
 4. Present: on a big screen (Screen Mirroring to an Apple TV or Mac, or a cable), with the Apple Watch remote, or with Remote for iPad (iPhone controls the iPad).
 5. Export: slide images, PDFs and PowerPoint (Editable Slides and Picture Slides) — open them in Keynote or PowerPoint.
