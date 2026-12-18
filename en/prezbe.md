@@ -19,7 +19,7 @@ As of December 17, 2026 Prezbe is available as public beta — [try it on TestFl
 
 I've built an app that turns your writing into presentations. Write a simple Markdown file, and Prezbe makes Keynote-style 1080p slides, a handout with your notes, and even a PowerPoint file. Present full screen, on a big screen, with your Apple Watch as a remote, or control your iPad from your iPhone. Everything syncs through iCloud Drive between iPhone, iPad and Mac.
 
-### [Join the beta (iOS/iPadOS 26 or macOS 26)][t]
+### ➡️ [Join the beta (iOS/iPadOS 26 or macOS 26)][t]
 
 Start with "Try the Sample" — it shows every slide type and explains how it's written. I'd love your feedback: take a screenshot in the app and tap Share Beta Feedback.
 
