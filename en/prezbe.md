@@ -73,3 +73,5 @@ Prezbe collects no personal information from anyone, including children.
 ### Changes and contact
 
 If this policy changes, we'll update this page and its date. Questions? [Write to me](/contact).
+
+[t]: https://testflight.apple.com/join/sQtsNyGz
