@@ -6,7 +6,7 @@ domain: prezbe.com
 
 # Prezbe - Markdown text in - beautiful slides out!
 
-Link to TestFlight of my [vibe coded](/vibe) app that [I built recently](/nooffice-97) will appear below, so stay tuned… or simply [subscribe to my newsletter](/news) to be notified.
+I've [vibe-coded](/vibe) an app that turns your writing into presentations. Write a simple Markdown file, and Prezbe makes Keynote-style 1080p slides, a handout with your notes, and even a PowerPoint file. Present full screen, on a big screen, with your Apple Watch as a remote, or control your iPad from your iPhone. Everything syncs through iCloud Drive between iPhone, iPad and Mac. [Try it on TestFlight][t]!
 
 ![{{ page.title }}](/img/{{ page.img }})
 
@@ -15,15 +15,13 @@ Link to TestFlight of my [vibe coded](/vibe) app that [I built recently](/nooffi
 
 ## Beta
 
-As of December 17, 2026 Prezbe is available as public beta — [try it on TestFlight][t]
-
-I've built an app that turns your writing into presentations. Write a simple Markdown file, and Prezbe makes Keynote-style 1080p slides, a handout with your notes, and even a PowerPoint file. Present full screen, on a big screen, with your Apple Watch as a remote, or control your iPad from your iPhone. Everything syncs through iCloud Drive between iPhone, iPad and Mac.
+December 17, 2026 Prezbe is a public beta — [TestFlight][t]:
 
 ### ➡️ [Join the beta (iOS/iPadOS 26 or macOS 26)][t]
 
 Start with "Try the Sample" — it shows every slide type and explains how it's written. I'd love your feedback: take a screenshot in the app and tap Share Beta Feedback.
 
-To understand the magic of Prezbe, it converts [this article](/prezbe-sample) into [this presentation](/pdf/prezbe.pdf).
+To understand the magic of Prezbe, it converts [this article](/prezbe-sample) ([source in Markdown](https://github.com/Nozbe/Michael.team/blob/master/en/prezbe-sample.md?plain=1)) into [this presentation](/pdf/prezbe.pdf).
 
 ## Testing
 
