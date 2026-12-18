@@ -34,7 +34,7 @@ To test Prezbe, open the app:
 5. Export: slide images, PDFs and PowerPoint (Editable Slides and Picture Slides) — open them in Keynote or PowerPoint.
 6. Polish speakers: gear menu › Language › Polski.
 
-Tell me what's confusing, what breaks, and what you'd want next. Send feedback with a screenshot (take a screenshot while Prezbe is open and tap Share Beta Feedback) or from the TestFlight app.
+Tell me what's confusing, what breaks, and what you'd want next. Send feedback with a screenshot (take a screenshot while Prezbe is open and tap Share Beta Feedback) or from the [TestFlight app][t].
 
 ## Privacy
 
